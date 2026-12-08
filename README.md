@@ -6,7 +6,7 @@ I'm a Computer Science undergraduate student (BSCS) at NUST-SEECS in Pakistan. I
 *   **Offline-Resilient POS System:** Building a Point of Sale and Queue Management System for local bakeries and sweet shops, focusing on offline capabilities.
 *   **DentaSense Concept:** Designing the system architecture and technical materials for an Edge-AI handheld oral screening device.
 *   **Continuous Learning:** Deep diving into cybersecurity fundamentals, CCNA networking, IP subnetting, and data engineering pipelines. 
-*   ** Recent wins:* Developed "Josh-e-Jung," a turn-based JavaFX RPG based on Desi mythology, and built a photoelectric heart rate/blood pressure monitoring system using op-amps and Arduino.
+*   ** Recent wins:** Developed "Josh-e-Jung," a turn-based JavaFX RPG based on Desi mythology, and built a photoelectric heart rate/blood pressure monitoring system using op-amps and Arduino.
 
 ### 🛠️ What tools do I use?
 *   **Languages & Frameworks:** C++, Java, Python, React.js, Kali Linux
